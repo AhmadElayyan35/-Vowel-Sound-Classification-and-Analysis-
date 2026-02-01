@@ -1,0 +1,91 @@
+{
+  "accuracy": 0.6222222222222222,
+  "macro_f1": 0.6173132256942965,
+  "report": {
+    "had": {
+      "precision": 0.6153846153846154,
+      "recall": 0.8,
+      "f1-score": 0.6956521739130435,
+      "support": 30.0
+    },
+    "hawed": {
+      "precision": 0.4375,
+      "recall": 0.4666666666666667,
+      "f1-score": 0.45161290322580644,
+      "support": 30.0
+    },
+    "hayed": {
+      "precision": 0.88,
+      "recall": 0.7333333333333333,
+      "f1-score": 0.8,
+      "support": 30.0
+    },
+    "head": {
+      "precision": 0.4,
+      "recall": 0.4666666666666667,
+      "f1-score": 0.4307692307692308,
+      "support": 30.0
+    },
+    "heed": {
+      "precision": 0.7647058823529411,
+      "recall": 0.8666666666666667,
+      "f1-score": 0.8125,
+      "support": 30.0
+    },
+    "herd": {
+      "precision": 0.7714285714285715,
+      "recall": 0.9,
+      "f1-score": 0.8307692307692308,
+      "support": 30.0
+    },
+    "hid": {
+      "precision": 0.5555555555555556,
+      "recall": 0.5,
+      "f1-score": 0.5263157894736842,
+      "support": 30.0
+    },
+    "hod": {
+      "precision": 0.4,
+      "recall": 0.4,
+      "f1-score": 0.4,
+      "support": 30.0
+    },
+    "hoed": {
+      "precision": 0.75,
+      "recall": 0.8,
+      "f1-score": 0.7741935483870968,
+      "support": 30.0
+    },
+    "hood": {
+      "precision": 0.5,
+      "recall": 0.36666666666666664,
+      "f1-score": 0.4230769230769231,
+      "support": 30.0
+    },
+    "hud": {
+      "precision": 0.7647058823529411,
+      "recall": 0.43333333333333335,
+      "f1-score": 0.5531914893617021,
+      "support": 30.0
+    },
+    "whod": {
+      "precision": 0.6875,
+      "recall": 0.7333333333333333,
+      "f1-score": 0.7096774193548387,
+      "support": 30.0
+    },
+    "accuracy": 0.6222222222222222,
+    "macro avg": {
+      "precision": 0.6272317089228854,
+      "recall": 0.6222222222222221,
+      "f1-score": 0.6173132256942965,
+      "support": 360.0
+    },
+    "weighted avg": {
+      "precision": 0.6272317089228854,
+      "recall": 0.6222222222222222,
+      "f1-score": 0.6173132256942963,
+      "support": 360.0
+    }
+  }
+}

@@ -1,0 +1,5 @@
+SVM(RBF): acc=0.4833, macroF1=0.4552
+RandomForest: acc=0.4278, macroF1=0.4228
+LogReg: acc=0.3889, macroF1=0.359
+KNN-5: acc=0.4417, macroF1=0.4307
+NearestCentroid: acc=0.4111, macroF1=0.386
